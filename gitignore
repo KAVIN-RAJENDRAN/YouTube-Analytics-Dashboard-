@@ -1,0 +1,12 @@
+# Excel temp/lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+
+# Backup files
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
